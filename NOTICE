@@ -1,3 +1,3 @@
 The files in media/ are from the Open Exercises Dataset (https://github.com/laurentwu/open-exercises-dataset) by Laurent Wu,
 licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
-Copied unmodified from commit 11828e88e24fbda1d4b45611670401082e0a77dd.
+Copied from commit 11828e88e24fbda1d4b45611670401082e0a77dd. Changes: the .webp files were converted from the original GIFs to animated WebP (same frames and timing) to cut their size; the .gif files are unmodified.
